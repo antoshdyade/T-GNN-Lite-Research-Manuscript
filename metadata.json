@@ -1,0 +1,6 @@
+{
+  "name": "T-GNN-Lite Research Manuscript",
+  "description": "Publication-ready Q1 SCI manuscript, benchmark tables, 300-DPI figures, and downloadable Word (.docx) export for T-GNN-Lite blockchain anomaly detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
